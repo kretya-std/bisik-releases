@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+  <channel>
+    <title>Bisik</title>
+    <item>
+      <title>Bisik 0.2.0</title>
+      <pubDate>Tue, 01 Dec 2026 03:41:34 +0000</pubDate>
+      <sparkle:version>2</sparkle:version>
+      <sparkle:shortVersionString>0.2.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Bisik now updates itself. It also warns you when the speech model for your language is not on this Mac yet, which can make transcription fail.</p>]]></description>
+      <enclosure url="https://github.com/kretya-std/bisik-releases/releases/download/v0.2.0/Bisik-0.2.0.zip" type="application/octet-stream" sparkle:edSignature="8sABiN7bKTRKc5rOQgEoE5ghz2sn+g1t7Ck/9WaM5AtLqHh5JI/ACPl5Rv7iMoc7ql+EWg+mmZSa3A+jLQNhDQ==" length="5147027"/>
+    </item>
+  </channel>
+</rss>
